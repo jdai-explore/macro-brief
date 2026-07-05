@@ -29,9 +29,14 @@ Rules: constitution.md section 7. Max 8 live. Underwritten 2026-07-05 (first run
 - Evidence [F]: core PCE 3.4% y/y rising (highest since Oct-23, BEA May); supercore
   proxy +0.3% m/m (BLS May); AHE 3.5%; consumer spending +0.7% m/m; Warsh price-
   stability rhetoric; ~25-30bp of hikes still priced for 2026 (Nasdaq, ING).
+- Evidence log 2026-07-05 (Sun update): OPEC+ +188K bbl/d Aug approved [F: CNBC
+  Jul 5]; Warsh Sintra Jul 1 "prices too high" [F: CNBC Jul 1]. Net: energy channel
+  weakening, core services claim unchanged.
 - Disconfirming (Jul-5): core CPI just 2.9% with core goods deflating; transportation
   services fell -0.6% (no energy pass-through); oil -20% removes pipeline pressure;
-  payrolls cracking argues demand cools services.
+  payrolls cracking argues demand cools services. Additional (Sun update): OPEC+ Aug
+  supply-add risks pulling 5y5y BE lower — market-implied inflation compression could
+  drag services-linked breakevens down and weaken the priced Sept hike.
 - Falsifier: 3 consecutive core CPI prints <=0.2% m/m AND core PCE y/y <3.0%.
 - TTL: 2027-01-05. Open challenges: none.
 
@@ -73,21 +78,31 @@ Rules: constitution.md section 7. Max 8 live. Underwritten 2026-07-05 (first run
 - Evidence [F]: 10y 4.49% held/rose on the week even through a payroll miss — only the
   front end rallied (Advisor Perspectives, T. Rowe); JGB 10y 2.78% on fiscal/issuance
   concerns; Japan JPY370T investment roadmap.
+- Evidence log 2026-07-05 (Sun update): DFII10 2.25% Jul 2 (+2bp), holding into
+  hike-odds fade [F: FRED DFII10]. Real yield NOT falling with front-end rally is
+  direct evidence of a term-premium bid.
 - Disconfirming (Jul-5): if labor cracks further, a growth bid for duration can
-  overwhelm term premium (falsifier condition guards this).
+  overwhelm term premium (falsifier condition guards this). Sun update: nil.
 - Falsifier (observable form; ACM level is G-005): 10y <4.10% for 20 consecutive
   sessions WITHOUT any of: NFP <50K, claims >260K, ISM mfg <47.
 - TTL: 2027-01-05. Open challenges: none.
 
-## T-6 | Real-yield transmission to long-duration equities (PROVISIONAL)
+## T-6 | Real-yield transmission to long-duration equities (ACTIVATED 2026-07-05)
 - Claim: Fading hike odds / falling real yields drive XBI and unprofitable-tech
-  outperformance; rising real yields the reverse. Confidence: 0.55 (baselines pending:
-  XBI level G-004, DFII10 G-001 — set numeric baselines Mon Jul 6).
+  outperformance; rising real yields the reverse. Confidence: 0.55.
+- Baselines (Jul 2 close): DFII10 = 2.25% [F: FRED DFII10]; XBI = 156.55 [F: Yahoo
+  Finance quote page, prior close inferred from Jul 3 open].
 - Direction: conditional. Horizon: T/C.
 - Evidence [F]: gold +2% and Dow record on hike-odds fade Jul 2 = duration-sensitive
   bid confirmed in adjacent assets.
-- Falsifier: 10y real yield moves >50bp either way over 3 months WITHOUT the predicted
-  relative XBI move (activate once baselines logged).
+- Evidence log 2026-07-05 (Sun update): baselines now numeric — falsifier converts
+  from placeholder to measurable.
+- Disconfirming (Jul-5): none today; baselines set at a moment where real yield
+  actually HELD (didn't fall) into hike-fade — a nuance the direction premise ("falling
+  real yields drive XBI") must survive over the coming weeks.
+- Falsifier: DFII10 moves ≥50bp either way from 2.25% baseline over 3 months WITHOUT
+  the correlated XBI move (defined as XBI vs SPX return differential of matching sign,
+  ≥5pp magnitude, over the same window).
 - TTL: 2027-01-05. Open challenges: none.
 
 ---
